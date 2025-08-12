@@ -1,0 +1,204 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-image: url(images/logoSpa-1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    width: 100%;  
+}
+
+.grid-layout{
+    height: 700px;
+    display: grid;
+    grid-template-areas: 'cabecera cabecera'
+                         'menu1 menu1' 
+                         'contenido lateral' 
+                         'footer footer';
+    grid-template-rows: 10% 5% auto 10%; 
+    grid-template-columns: 40%;                    
+
+    background-color: rgb(166, 174, 171);
+}
+
+.caja {
+    border: 1px white;
+    background-color: #96D9F3;
+    text-align: right;
+    padding: 20px;
+}
+
+.c1 { 
+    grid-area: cabecera;
+    background-color: #96D9F3;
+    display: flex;
+    justify-content:right;
+    align-items: center;
+    padding: .5rem 2rem;
+}
+
+.c2 {
+   grid-area: menu1;
+    background-color: aquamarine;  
+}
+.c3 {
+    grid-area: contenido;
+    background: url(images/Fondocaja3-2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-size: 30px;
+    font-style: oblique;
+    text-align: left;
+    
+}
+
+.c4 {
+    grid-area: lateral;
+    background-image: url(images/imagenfondoMed.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    width: 93%;
+    text-align: center;
+
+
+}
+
+.image-piel {
+    margin-top: 15px;
+    border-radius: 5%;
+    width: 70%;
+    
+}
+
+.c5 {
+    grid-area: footer;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+.img_logo {
+    margin-top: 20px;
+    width: 30%;
+    animation: 
+    change-color 5s 1;
+}
+
+header{
+    background: rgb(95, 110, 144);
+    height: auto;
+    width: 100%;
+}
+
+#leftMenu #botonX{
+    display: none;
+}
+
+#barras{
+    display: none;
+}
+
+nav {
+    display: flex;
+    justify-content: stretch;
+
+}
+
+nav a{
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover{
+    background-color: rgb(172, 201, 203);
+}
+
+.listaC4{
+    margin-top: 20px;
+    margin-right: 55px;
+    color: rgb(107, 128, 176);
+    font-size: 30px;
+    font-style: oblique;
+    text-align: right;
+   
+}
+
+@media (max-width:700px){
+
+    #leftMenu {
+        height: 100vh;
+        position:fixed;
+        width: 0;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        background: rgb(34, 162, 164);
+        overflow-x: hidden;
+        transition: .5s;
+    }
+
+    #leftMenu #botonX{
+    display: block;
+    }
+
+    #barras{
+    display: block;
+    }
+    
+    .leftNav{
+        display: block;
+    }
+
+    #leftMenu a{
+        padding: 8px 8px 8px 15px;
+        font-size: 15px;
+        display:block;
+        color: white;
+        text-decoration: none;
+        transition: .5s;
+
+    }
+
+    .image-piel {
+        width: 80%;
+    }
+
+    .img_logo {
+        width: 50%;
+    }
+
+    .c3 {
+        width: 100%;
+    }
+
+    .listaC4 {
+         font-size:100%;
+         color: black;
+         justify-content: center;
+    }    
+}
+@keyframes change-color {
+    0% {
+        color: black ;
+        width: 10%;
+    }
+    100% {
+        color:rgb(34, 162, 164);
+        width: 50% ;
+    }
+}
+
